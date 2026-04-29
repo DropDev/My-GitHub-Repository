@@ -1,2 +1,1 @@
-# My GitHub Repository
-Website Code
+# This is where you can explain project information about guidelines, functions, software and other requirements.
